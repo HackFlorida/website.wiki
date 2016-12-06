@@ -1,0 +1,1 @@
+**Encrypting via the digest() function in PostGres: ** https://www.postgresql.org/docs/current/static/pgcrypto.html
