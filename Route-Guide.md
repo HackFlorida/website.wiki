@@ -37,12 +37,37 @@
 
      api/sponsors/{name}
          example output: {"name":"Bluebell Icecream","order":0,"imgURL":"http://yep.com/img"}
-
+***
 
 ###Users Data
 
+The users table consists of four columns: **username**, **password**, **role** and **data**.
+   
+The role field can be one of the following ['**hacker**','**volunteer**','**mentor**','**sponsor**','**organizer**']
+   
+The data field stores a JSON object with the information about that user. This is what will be returned to the client upon making a GET request. Here are examples of the JSON objects for all types of users.
+
+    hacker => {"bus":true,"name":"Juan Alfaro","email":"jfa13b@my.fsu.edu","major":"Computer Science","gender":"male","github":"https://www.github.com","rLunch":true,"rShirt":true,"resume":"https://drive.google.com","school":"Harvard Univerty","rDinner":true,"website":"https://www.google.com","birthday":"1995/18/1","linkedin":"https://www.linkedin.com/","rSticker":true,"wifiPass":"password","ethnicity":"white","dietaryRes":"vegetarian","rBreakfast":true,"schoolClass":"What","studentOrgs":["ACM","SHPE"]}
+
+    volunteer => {"name":"John Dongy","rLunch":true,"rShirt":true,"school":"Florida State University","rDinner":true,"rBreakfast":true}
+
+    mentor => {"name":"John Dengy","rLunch":true,"rShirt":true,"skills":["C++","MySQL","Flask"],"company":"Adobe","rDinner":true,"wifiPass":"password","rBreakfast":true}
+
+    sponsor => {"name":"John Lee","rLunch":true,"rShirt":true,"company":"IBM","rDinner":true,"wifiPass":"password","rBreakfast":true}
+
+    organizer => {"name":"John Organo","duties":["clean it all","walk the dog"],"rLunch":true,"rShirt":true,"rDinner":true,"rBreakfast":true}
+
+There are currently 5 users in the database. Here are their usernames. ALL THE PASSWORDS ARE "password":
+
+    juanfalfaro
+    johnvolun
+    johnmentor
+    johnspons
+    johnorga
+
+Here are the routes:
 ***
      api/users/{username} 
-         example output: 
+         example output: {"bus":true,"name":"Juan Alfaro","email":"jfa13b@my.fsu.edu","major":"Computer Science","gender":"male","github":"https://www.github.com","rLunch":true,"rShirt":true,"resume":"https://drive.google.com","school":"Harvard Univerty","rDinner":true,"website":"https://www.google.com","birthday":"1995/18/1","linkedin":"https://www.linkedin.com/","rSticker":true,"wifiPass":"password","ethnicity":"white","dietaryRes":"vegetarian","rBreakfast":true,"schoolClass":"What","studentOrgs":["ACM","SHPE"]}
 
 
