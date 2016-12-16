@@ -7,7 +7,7 @@
      api/countdowns 
          example output: [{"end":"2016-10-11 12:12:12","label":"First Countdown","start":"2016-10-10 12:12:12"},{"end":"2016-10-11 12:12:12","label":"Second Countdown","start":"2016-10-10 12:12:12"}]
 
-     api/countdown/{label}
+     api/countdowns/{label}
          example output: {"end":"2016-10-11 12:12:12","label":"First Countdown","start":"2016-10-10 12:12:12"}
   
 #####Schedule
